@@ -1,4 +1,5 @@
 # SurgeGuard
+by Team-Tomatoes
 
 SurgeGuard is a policy-gated hospital surge command simulation built with the
 Model Context Protocol (MCP), NitroStack, TypeScript, Next.js, and React.
