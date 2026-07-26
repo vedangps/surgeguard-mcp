@@ -11,7 +11,7 @@ import { SystemHealthCheck } from './health/system.health.js';
 @McpApp({
   module: AppModule,
   server: {
-    name: 'surgeguard-mcp',
+    name: 'care360-surge-command',
     version: '1.0.0'
   },
   logging: {
@@ -20,7 +20,7 @@ import { SystemHealthCheck } from './health/system.health.js';
 })
 @Module({
   name: 'app',
-  description: 'Root application module',
+  description: 'Care360 Surge Command policy-gated hospital operations server',
   imports: [
     ConfigModule.forRoot(),
     SurgeGuardModule
